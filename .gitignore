@@ -1,0 +1,5 @@
+public/
+resources/
+.hugo_build.lock
+themes/LoveIt/exampleSite/
+send_zip_blog_to_server.sh
